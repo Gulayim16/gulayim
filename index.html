@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O‘zbekiston Durdonalari | Tarixiy Obidalar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<li>
+    <button id="theme-toggle" style="cursor:pointer; padding: 5px 10px; border-radius: 15px; border:none; background:#2c3e50; color:white;">
+        <i id="theme-icon" class="fas fa-moon"></i>
+    </button>
+</li>
+<script>
+    const btn = document.getElementById('theme-toggle');
+    const icon = document.getElementById('theme-icon');
+
+    btn.addEventListener('click', function() {
+        // 1. Body klassini almashtirish
+        document.body.classList.toggle('dark-mode');
+
+        // 2. Ikonkani almashtirish (Oy/Quyosh)
+        if (document.body.classList.contains('dark-mode')) {
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+            btn.style.background = '#f1c40f'; // Tungi rejimda tugma rangi
+        } else {
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+            btn.style.background = '#2c3e50'; // Kunduzgi rejimda tugma rangi
+        }
+    });
+</script>
+<header>
+    <div class="container navbar">
+        <div class="logo">O‘zbekiston <span>Tarixi</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Asosiy</a></li>
+                <li><a href="#gallery">Obidalar</a></li>
+                <li><a href="#info">Ma'lumotlar</a></li>
+                <li><a href="#map">Xarita</a></li>
+                <li><a href="#comment">Aloqa</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>O‘zbekistonning Boqiylik Timsollari</h1>
+        <p>Buyuk Ipak yo'li chorrahasidagi 3000 yillik tarixga ega me'moriy durdonalar bilan tanishing.</p>
+        <a href="#gallery" class="btn-main">Sayohatni boshlash</a>
+    </div>
+</section>
+
+<section id="gallery" class="container">
+    <h2 class="section-title">Tarixiy Obidalar Galereyasi</h2>
+    <div class="gallery-grid">
+        <div class="card">
+            <div class="img-box"><img src="registan.jpg" alt="Registon"></div>
+            <div class="card-info">
+                <h3>Registon maydoni</h3>
+                <p>Samarqandning yuragi, uch madrasadan iborat ansambl.</p>
+                <a href="https://uz.wikipedia.org/wiki/Registon" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="iychan.jpg" alt="Itchan Kala"></div>
+            <div class="card-info">
+                <h3>Ichan-Qal'a</h3>
+                <p>Xiva - ochiq osmon ostidagi muzey-shahar.</p>
+                <a href="https://uz.wikipedia.org/wiki/Ichan-Qal%CA%BCa" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="ark.jpg" alt="Ark"></div>
+            <div class="card-info">
+                <h3>Buxoro Arki</h3>
+                <p>Qadimgi Buxoro hukmdorlarining qarorgohi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Buxoro_arki" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="gur e amir.jpg" alt="Gur Amir"></div>
+            <div class="card-info">
+                <h3>Go'ri Amir</h3>
+                <p>Amir Temur va temuriylar xonadoni maqbarasi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Go%CA%BBr_Amir" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="kalon.jpg" alt="Poyi Kalon"></div>
+            <div class="card-info">
+                <h3>Poyi Kalon</h3>
+                <p>Buxorodagi minorai kalon va masjid majmuasi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Poyi_Kalon" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="shohizinda.jpg" alt="Shohi Zinda"></div>
+            <div class="card-info">
+                <h3>Shohi Zinda</h3>
+                <p>Samarqandning moviy koshinli maqbaralar ko'chasi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Shohi_Zinda" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="bibixonim.jpg" alt="Bibi Xonim"></div>
+            <div class="card-info">
+                <h3>Bibi Xonim masjidi</h3>
+                <p>Temur davrining eng yirik monumental masjidi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Bibixonim_masjidi" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="chorbakr.jpg" alt="Chor Bakr"></div>
+            <div class="card-info">
+                <h3>Chor Bakr</h3>
+                <p>Buxoro yaqinidagi "O'liklar shahri" nekropoli.</p>
+                <a href="https://uz.wikipedia.org/wiki/Chor_Bakr" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="sitorai.jpg" alt="Sitorai Mohi Xosa"></div>
+            <div class="card-info">
+                <h3>Sitorai Mohi Xosa</h3>
+                <p>Buxoro amirlarining yozgi saroyi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Sitorai_Mohi_Xosa" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="kalon.jpg" alt="Minora"></div>
+            <div class="card-info">
+                <h3>Minorai Kalon</h3>
+                <p>Chingizxonni ham hayratga solgan mo'jiza.</p>
+                <a href="https://uz.wikipedia.org/wiki/Minorai_Kalon" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="hazrati.jpg" alt="Hast Imom"></div>
+            <div class="card-info">
+                <h3>Hazrati Imom</h3>
+                <p>Toshkentdagi eng muqaddas diniy majmua.</p>
+                <a href="https://uz.wikipedia.org/wiki/Hazrati_Imom_majmuasi" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="oqsaroy.jpg" alt="Oqsaroy"></div>
+            <div class="card-info">
+                <h3>Oqsaroy</h3>
+                <p>Shahrisabzdagi Amir Temur tomonidan qurilgan mahobatli saroy.</p>
+                <a href="https://uz.wikipedia.org/wiki/Oqsaroy_(Shahrisabz)" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="fayoztepa.jpg" alt="Fayoztepa"></div>
+            <div class="card-info">
+                <h3>Fayoztepa</h3>
+                <p>Termizdagi qadimgi buddaviylik ibodatxonasi.</p>
+                <a href="https://uz.wikipedia.org/wiki/Fayoztepa" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="ulugbek.jpg" alt="Rasadxona"></div>
+            <div class="card-info">
+                <h3>Ulug'bek rasadxonasi</h3>
+                <p>O'rta asrlarning eng mukammal astronomik inshooti.</p>
+                <a href="https://uz.wikipedia.org/wiki/Ulug%CA%BCbek_rasadxonasi" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-box"><img src="somoniy.jpg" alt="Somoniy"></div>
+            <div class="card-info">
+                <h3>Ismoil Somoniy maqbarasi</h3>
+                <p>Pishiq g'ishtdan qurilgan me'moriy mo'jiza (IX-X asr).</p>
+                <a href="https://uz.wikipedia.org/wiki/Ismoil_Somoniy_maqbarasi" target="_blank" class="wiki-link">Wikipedia <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="video-tour" class="container">
+    <h2 class="section-title">O‘zbekiston Bo'ylab Video Sayohat</h2>
+    <div class="video-wrapper">
+        <iframe 
+            width="100%" 
+            height="500" 
+            src="video.mp4" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+<section id="info" class="container">
+    <h2 class="section-title">Asosiy ma'lumotlar jadvali</h2>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Obida</th>
+                    <th>Shahar</th>
+                    <th>Davr</th>
+                    <th>Holati</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Registon</td><td>Samarqand</td><td>XV-XVII asr</td><td>YUNESKO</td></tr>
+                <tr><td>Ichan Qal'a</td><td>Xiva</td><td>XVIII-XIX asr</td><td>YUNESKO</td></tr>
+                <tr><td>Ark qal'asi</td><td>Buxoro</td><td>V-XX asr</td><td>Muzey</td></tr>
+                <tr><td>Oqsaroy</td><td>Shahrisabz</td><td>XIV asr</td><td>Vayrona/Muzey</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="comment" class="container">
+    <div class="form-card">
+        <h2 class="section-title">Fikringizni qoldiring</h2>
+        <form>
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="email" placeholder="Email manzilingiz">
+            <textarea rows="4" placeholder="Sizga qaysi obida ko'proq yoqadi?"></textarea>
+            <button type="submit" class="btn-submit">Fikrni yuborish</button>
+        </form>
+    </div>
+</section>
+<section id="map" class="container">
+    <h2 class="section-title">Tarixiy obidalar xaritada</h2>
+    <div class="map-wrapper">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d196639.2356133221!2d66.81432491176214!3d39.6500222046961!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f4d19196007bdf3%3A0xc414d05421a438!2sSamarqand%2C%20O%CA%BBzbekiston!5e0!3m2!1suz!2s!4v1709600000000!5m2!1suz!2s" 
+            width="100%" 
+            height="450" 
+            style="border:0; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+<section id="transport" class="container">
+    <h2 class="section-title">Toshkentdan Viloyatlarga Borish Yo‘llari</h2>
+    <div class="transport-grid">
+        <div class="transport-card">
+            <div class="icon-circle"><i class="fas fa-bus"></i></div>
+            <h3>Turistik Avtobus</h3>
+            <p>Guruh bo'lib sayohat qilish uchun eng qulay tanlov.</p>
+            <ul class="transport-details">
+                <li><strong>Yo'nalish:</strong> Toshkent - Samarqand - Buxoro</li>
+                <li><strong>Vaqt:</strong> 4-6 soat</li>
+                <li><strong>Narx:</strong> Arzon (Hamyonbop)</li>
+            </ul>
+        </div>
+
+        <div class="transport-card">
+            <div class="icon-circle"><i class="fas fa-train"></i></div>
+            <h3>Afrosiyob Poyezdi</h3>
+            <p>Eng tez va shinam transport turi.</p>
+            <ul class="transport-details">
+                <li><strong>Yo'nalish:</strong> Toshkent - Buxoro - Xiva</li>
+                <li><strong>Vaqt:</strong> 2-4 soat (Samarqandgacha)</li>
+                <li><strong>Narx:</strong> O'rtacha</li>
+            </ul>
+        </div>
+
+        <div class="transport-card">
+            <div class="icon-circle"><i class="fas fa-car"></i></div>
+            <h3>Shaxsiy Transfer</h3>
+            <p>Maxsus haydovchi bilan xohlagan manzilingizga.</p>
+            <ul class="transport-details">
+                <li><strong>Yo'nalish:</strong> Istalgan manzilga</li>
+                <li><strong>Vaqt:</strong> Tezkor</li>
+                <li><strong>Narx:</strong> Premium</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="special-route">
+        <div class="route-info">
+            <h3><i class="fas fa-map-marked-alt"></i> Akchakul Travel: Xiva Yo'nalishi</h3>
+            <p>Toshkentdan Xivaga borish uchun eng optimal reja: <strong>Samolyot (Urganch) + Shaxsiy Transfer (Xiva)</strong>. Bu sizning vaqtingizni tejaydi va Ichan-Qal'aning sehrli oqshomidan zavqlanishingizga imkon beradi.</p>
+        </div>
+    </div>
+</section>
+<div class="booking-section">
+    <div class="contact-cards">
+        <div class="c-card">
+            <i class="fas fa-phone-alt"></i>
+            <h4>Bog'lanish</h4>
+            <p>+998 90 123 45 67</p>
+            <a href="tel:+998901234567" class="btn-sm">Qo'ng'iroq qilish</a>
+        </div>
+
+        <div class="c-card">
+            <i class="fab fa-telegram-plane"></i>
+            <h4>Telegram Bot</h4>
+            <p>@akchakul_travel_bot</p>
+            <a href="https://t.me/your_bot" target="_blank" class="btn-sm">Xabar yozish</a>
+        </div>
+
+        <div class="c-card">
+            <i class="fas fa-info-circle"></i>
+            <h4>Batafsil</h4>
+            <p>uzbekistan.travel</p>
+            <a href="https://uzbekistan.travel" target="_blank" class="btn-sm">Saytga o'tish</a>
+        </div>
+    </div>
+
+    <div class="quick-form">
+        <h3 data-key="form_title">Sayohat uchun ariza qoldiring</h3>
+        <form id="tourForm">
+            <div class="input-group">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="tel" placeholder="+998 __ ___ __ __" required>
+                <select>
+                    <option value="khiva">Xiva (Ichan-Qal'a)</option>
+                    <option value="samarkand">Samarqand (Registon)</option>
+                    <option value="bukhara">Buxoro (Ark)</option>
+                </select>
+                <button type="submit" class="btn-send">Yuborish</button>
+            </div>
+        </form>
+    </div>
+</div>
+<section id="guides" class="container">
+    <h2 class="section-title">Professional Gidlarimiz</h2>
+    <div class="guides-grid">
+        <div class="guide-card">
+            <div class="guide-img">
+                <img src="16.jpg" alt="Xiva Gidi">
+                <div class="status-online">Online</div>
+            </div>
+            <div class="guide-info">
+                <h3>Azamat Aliev</h3>
+                <p class="specialty"><i class="fas fa-map-marker-alt"></i> Xiva (Ichan-Qal'a) gidi</p>
+                <p class="bio">7 yillik tajriba. Ingliz, rus va o'zbek tillarida erkin so'zlashadi.</p>
+                <div class="guide-actions">
+                    <a href="https://t.me/azamat_guide" class="btn-sms"><i class="fab fa-telegram-plane"></i> SMS yozish</a>
+                    <button class="btn-book" onclick="openBooking('Azamat Aliev')">Bron qilish</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="guide-card">
+            <div class="guide-img">
+                <img src="17.jpg" alt="Samarqand Gidi">
+            </div>
+            <div class="guide-info">
+                <h3>Malika Karimova</h3>
+                <p class="specialty"><i class="fas fa-map-marker-alt"></i> Samarqand gidi</p>
+                <p class="bio">Tarix fanlari nomzodi. Registon va Shohi Zinda bo'yicha ekspert.</p>
+                <div class="guide-actions">
+                    <a href="https://t.me/malika_guide" class="btn-sms"><i class="fab fa-telegram-plane"></i> SMS yozish</a>
+                    <button class="btn-book" onclick="openBooking('Malika Karimova')">Bron qilish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3 id="modalTitle">Gidni bron qilish</h3>
+        <form id="guideBookingForm">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="date" required>
+            <textarea placeholder="Qo'shimcha istaklar (masalan: oilaviy sayohat)"></textarea>
+            <button type="submit" class="btn-submit">Arizani yuborish</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>Abutalipova Gulayim Al-Xorezmiy maktab o'quvchisi.</p>
+</footer>
+
+</body>
+</html>
